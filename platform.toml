@@ -1,0 +1,16 @@
+[project]
+name = "help-plugin"
+type = "plugin"
+ci = "github"
+language = "php"
+
+[source_host]
+kind = "github"
+repo = "BooPixel/help-plugin"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
