@@ -1,0 +1,5 @@
+test:
+  php_lint:
+    plugin: shell
+    commands:
+      - "cd %BUILD_PATH% && find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l > /dev/null"
