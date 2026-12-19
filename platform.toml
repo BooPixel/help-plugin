@@ -1,8 +1,8 @@
 [project]
 name = "help-plugin"
-type = "plugin"
+type = "web"
 ci = "github"
-language = "php"
+language = "node"
 
 [source_host]
 kind = "github"
