@@ -1,159 +1,174 @@
-=== BooChat Connect ===
-Contributors: boopixel
-Tags: chatbot, ai, n8n, automation, customer service
-Requires at least: 5.0
-Tested up to: 6.9
-Requires PHP: 7.2
-Stable tag: 1.0.0
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+# BooPixel AI Chat Connect for n8n
 
-Connect your WordPress site to n8n workflows for intelligent AI-powered customer service chat automation.
+[![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-blue)](https://wordpress.org/)
+[![PHP](https://img.shields.io/badge/PHP-7.2%2B-purple)](https://php.net/)
+[![License](https://img.shields.io/badge/License-GPLv2-green)](https://www.gnu.org/licenses/gpl-2.0.html)
 
-== Description ==
+**BooPixel AI Chat Connect for n8n** é um plugin WordPress moderno que integra um chatbot inteligente com workflows n8n, permitindo automação de atendimento ao cliente, respostas em tempo real e integração com qualquer serviço externo ou modelo de IA.
 
-BooChat Connect – AI Chatbot & n8n Automation brings intelligent customer interaction directly to your WordPress website.
+## 🚀 Características Principais
 
-Add a modern, lightweight chatbot popup that integrates seamlessly with n8n, allowing you to automate workflows, respond to visitors in real time, collect leads, and connect your chat interface to any external service or AI model.
+- ✅ **Integração n8n** - Conecte-se a workflows n8n via webhook
+- ✅ **Interface Customizável** - Cores, fontes, ícones e mensagens personalizáveis
+- ✅ **Pronto para IA** - Conecte-se a ChatGPT, Claude, Gemini e mais via n8n
+- ✅ **Multilíngue** - Suporte para Inglês, Português e Espanhol
+- ✅ **Estatísticas** - Dashboard com gráficos e análises
+- ✅ **Sessões** - Gerenciamento e exportação de conversas
+- ✅ **Responsivo** - Funciona em todos os dispositivos
+- ✅ **Leve e Rápido** - Código otimizado com dependências mínimas
 
-Perfect for businesses that want to automate customer support, boost conversions, and create smarter interactions using visual, no-code automation.
+## 📦 Instalação
 
-= Key Features =
+### Instalação Automática
 
-* **Fully customizable chat popup** (colors, icons, texts)
-* **Direct n8n Webhook integration**
-* **AI-ready**: connect to ChatGPT, Claude, Gemini, Llama, and more (via n8n)
-* **Lightweight, fast, and compatible** with all WordPress themes
-* **Custom Chat Icon**: Upload your own icon for the chat header
-* **Multilingual interface**: English, Portuguese, and Spanish
-* **Settings Management**: Configure API URL and chat settings
-* **Responsive Design**: Mobile-friendly chat interface
-* **Session Management**: Automatic session tracking
-* **Real-time Messaging**: Send and receive messages instantly
+1. Acesse **Plugins > Adicionar Novo** no WordPress
+2. Procure por "BooPixel AI Chat Connect for n8n"
+3. Clique em **Instalar Agora**
+4. Clique em **Ativar**
 
-= What You Can Automate =
+### Instalação Manual
 
-* 24/7 AI-powered customer support bots
-* Sales assistants that send quotes automatically
-* Integration with external APIs, databases, and web services
-* Personalized replies using AI via n8n workflows
+1. Baixe o arquivo ZIP do plugin
+2. Acesse **Plugins > Adicionar Novo > Enviar Plugin**
+3. Selecione o arquivo ZIP e clique em **Instalar Agora**
+4. Clique em **Ativar**
 
-= Why Choose BooChat Connect =
+## ⚙️ Requisitos
 
-* ✔ Seamless n8n integration
-* ✔ Modern UI and smooth experience
-* ✔ Perfect for AI-based chat flows
-* ✔ Zero coding needed
-* ✔ Ultra-flexible — works with any tool connected to n8n
-* ✔ Ideal for agencies, freelancers, support teams, and e-commerce
+- WordPress 5.0 ou superior
+- PHP 7.2 ou superior (PHP 7.4+ recomendado)
+- MySQL 5.6 ou superior
+- Instância n8n ativa com workflows de webhook
 
-= How It Works =
+## 🔧 Configuração Rápida
 
-== Frontend Chat Flow ==
+1. **Ative o plugin** no WordPress
+2. **Configure o webhook n8n** em **BooPixel Chat > Configurações**
+3. **Personalize a aparência** em **BooPixel Chat > Personalização**
+4. O chat aparecerá automaticamente no frontend!
 
-1. **Plugin Activation**: Once activated, the chat popup automatically appears on your website (bottom-right corner, after 1 second delay)
+## 📚 Documentação
 
-2. **User Interaction**:
-   * User clicks the chat popup to open the chat window
-   * Welcome message is displayed
-   * User types a message and clicks "Send"
+### 📖 Documentação Completa
 
-3. **Message Processing**:
-   * JavaScript generates/retrieves session ID (stored in localStorage)
-   * AJAX request sent to WordPress with message and session ID
-   * WordPress forwards message to your n8n webhook URL
-   * n8n workflow processes the message (AI, database, API calls, etc.)
-   * n8n returns response
-   * WordPress receives response and displays it in the chat
+Acesse a documentação completa com MkDocs:
 
-4. **Response Display**:
-   * Bot response appears in chat window
-   * User can continue conversation
-   * Session persists throughout the conversation
+```bash
+# Instalar dependências
+pip install -r requirements.txt
 
-== Setup Process ==
+# Servir localmente
+mkdocs serve
+```
 
-1. Install and activate BooChat Connect
-2. Configure your n8n webhook URL in the plugin settings
-3. Customize the chat appearance to match your brand
-4. The chat widget automatically appears on your frontend
-5. User messages are sent to your n8n workflow
-6. Responses from your workflow are displayed in the chat
+Acesse: `http://127.0.0.1:8000`
 
-= n8n Integration =
+### 📋 Guias Disponíveis
 
-BooChat Connect sends messages to your n8n webhook in the following format:
+- **[Guia SVN Completo](docs/guia-svn/index.md)** - Upload para WordPress.org
+- **[Comandos Rápidos](docs/guia-svn/comandos-rapidos.md)** - Referência rápida
+- **[Configurar Credenciais](docs/guia-svn/configurar-credenciais.md)** - Setup SVN
+- **[Scripts de Automação](docs/scripts/upload-svn.md)** - Scripts automatizados
+- **[FAQ](docs/recursos/faq.md)** - Perguntas frequentes
 
-`json
+## 🛠️ Scripts Disponíveis
+
+### Upload para SVN
+
+```bash
+./scripts/upload-to-svn.sh
+```
+
+Script automatizado que faz upload completo do plugin para WordPress.org.
+
+### Preparar Arquivos
+
+```bash
+./scripts/prepare-svn.sh
+```
+
+Prepara arquivos antes do upload, criando uma pasta limpa.
+
+## 🔗 Integração n8n
+
+O plugin envia mensagens para seu webhook n8n no formato:
+
+```json
 {
   "sessionId": "unique-session-id",
   "action": "sendMessage",
   "chatInput": "user message text"
 }
-`
+```
 
-Your n8n workflow should return a response in this format:
+Seu workflow n8n deve retornar:
 
-`json
+```json
 {
   "output": "response message text"
 }
-`
+```
 
-= Customization Options =
+## 📊 Recursos do Admin
 
-* Chat name and welcome message
-* Primary and secondary gradient colors
-* Chat background color
-* Text color
-* Font family and size
-* Language selection (auto-detects from WordPress)
+- **Painel Principal** - Dashboard com informações e links rápidos
+- **Personalização** - Painel visual para customizar a aparência
+- **Configurações** - Configure webhook n8n e preferências
+- **Estatísticas** - Gráficos interativos e análises
+- **Sessões** - Visualize, pesquise e exporte conversas
 
-== Installation ==
+## 🌍 Idiomas Suportados
 
-= Automatic Installation =
+- 🇺🇸 Inglês (English)
+- 🇧🇷 Português (Português)
+- 🇪🇸 Espanhol (Español)
 
-1. Log in to your WordPress admin panel
-2. Navigate to Plugins > Add New
-3. Search for "BooChat Connect"
-4. Click "Install Now"
-5. Click "Activate"
+## 📝 Changelog
 
-== Frequently Asked Questions ==
+### 1.0.0
+- Lançamento inicial
+- Integração completa com n8n
+- Interface customizável
+- Gerenciamento de sessões
+- Dashboard de estatísticas
+- Suporte multilíngue
+- Funcionalidade de exportação
+- Design responsivo
 
-= Do I need n8n to use this plugin? =
+## 🤝 Contribuindo
 
-Yes, BooChat Connect requires an n8n webhook URL to function. You'll need to set up an n8n workflow that handles the chat messages and returns responses.
+Contribuições são bem-vindas! Por favor:
 
-= Can I customize the chat appearance? =
+1. Faça um fork do repositório
+2. Crie uma branch para sua feature (`git checkout -b feature/amazing-feature`)
+3. Commit suas mudanças (`git commit -m 'Add amazing feature'`)
+4. Push para a branch (`git push origin feature/amazing-feature`)
+5. Abra um Pull Request
 
-Yes! The plugin includes extensive customization options for colors, fonts, chat name, and welcome message. All settings are available in the plugin's main panel.
+## 📄 Licença
 
-= Does it work on mobile devices? =
+Este plugin é licenciado sob a **GPLv2 ou posterior**.
 
-Yes, the chat widget is fully responsive and works on all devices including mobile phones and tablets.
+```
+Copyright (c) 2024 BooPixel
 
-= What languages are supported? =
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+```
 
-The plugin automatically detects your WordPress language and supports English, Portuguese, and Spanish. You can also manually select a language in the settings.
+## 🔗 Links
 
-= How are chat sessions tracked? =
+- **Website:** https://boopixel.com
+- **Suporte:** https://boopixel.com/support
+- **WordPress.org:** https://wordpress.org/plugins/boopixel-ai-chat-for-n8n
+- **Documentação:** Veja a pasta `docs/` ou execute `mkdocs serve`
 
-Each user gets a unique session ID that persists throughout their conversation. This allows for conversation continuity and ensures that each conversation maintains context.
+## 👨‍💻 Desenvolvido por
 
-== Screenshots ==
+**BooPixel**
 
-1. Chat widget on frontend
-2. Main panel dashboard with information and quick links
-3. Customization panel for chat appearance settings
-4. Settings page with n8n webhook configuration
+---
 
-== Support ==
-
-For support, please visit: https://boopixel.com/support
-Email: email@boopixel.com
-
-== Credits ==
-
-Developed by BooPixel
-Website: https://boopixel.com
+⭐ Se este plugin foi útil, considere dar uma estrela no repositório!
