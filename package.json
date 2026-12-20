@@ -5,6 +5,7 @@
   "scripts": {
     "build": "./build.sh",
     "zip": "./build.sh",
+    "test": "composer install --no-interaction --prefer-dist --no-progress && vendor/bin/phpunit",
     "lint": "find . -name '*.php' -not -path './node_modules/*' -not -path './vendor/*' -not -path './.worktrees/*' -print0 | xargs -0 -n1 php -l > /dev/null"
   },
   "keywords": [
