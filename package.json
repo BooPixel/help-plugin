@@ -4,7 +4,8 @@
   "description": "AI Chatbot with n8n Automation - Connect your WordPress site to n8n workflows for intelligent customer service chat automation.",
   "scripts": {
     "build": "./build.sh",
-    "zip": "./build.sh"
+    "zip": "./build.sh",
+    "lint": "find . -name '*.php' -not -path './node_modules/*' -not -path './vendor/*' -not -path './.worktrees/*' -print0 | xargs -0 -n1 php -l > /dev/null"
   },
   "keywords": [
     "chatbot",
